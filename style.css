@@ -41,3 +41,7 @@
   .hero{min-height:560px}
 }
 
+/* Keep the two-line service headline balanced on narrow phones. */
+@media(max-width:760px){.page-hero h1{font-size:clamp(32px,9vw,56px);line-height:1.12}}
+@media(max-width:380px){.page-hero h1{font-size:32px}}
+
