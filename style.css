@@ -53,3 +53,16 @@
 .page-hero{padding-left:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2));padding-right:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2))}
 @media(max-width:760px){.intro,.content,.services,.feature-photo,.page-hero{padding-left:8vw;padding-right:8vw}.content{width:100%}}
 
+/* Center site content on a 1,200px desktop grid, with fluid gutters on smaller screens. */
+:root{--wrap:1200px}
+.nav{padding-left:max(24px,calc((100vw - 1200px)/2));padding-right:max(24px,calc((100vw - 1200px)/2))}
+.intro{width:100%;max-width:none;margin-inline:0;padding-left:max(24px,calc((100vw - 1200px)/2));padding-right:max(24px,calc((100vw - 1200px)/2))}
+.services,.feature-photo,.page-hero{padding-left:max(24px,calc((100vw - 1200px)/2));padding-right:max(24px,calc((100vw - 1200px)/2))}
+.content{width:100%;max-width:none;margin-inline:0;padding-left:max(24px,calc((100vw - 1200px)/2));padding-right:max(24px,calc((100vw - 1200px)/2))}
+footer{padding-left:max(24px,calc((100vw - 1200px)/2));padding-right:max(24px,calc((100vw - 1200px)/2))}
+@media(max-width:760px){
+  .nav{padding-left:clamp(20px,6.4vw,26px);padding-right:clamp(20px,6.4vw,26px)}
+  .intro,.services,.feature-photo,.page-hero,.content,footer{padding-left:clamp(20px,6.4vw,26px);padding-right:clamp(20px,6.4vw,26px)}
+  .content{width:100%}
+}
+
