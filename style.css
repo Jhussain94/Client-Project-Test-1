@@ -45,3 +45,11 @@
 @media(max-width:760px){.page-hero h1{font-size:clamp(32px,9vw,56px);line-height:1.12}}
 @media(max-width:380px){.page-hero h1{font-size:32px}}
 
+/* Keep capped content columns readable on ultra-wide windows and highly zoomed-out tabs. */
+.intro{padding-left:clamp(24px,9vw,104px);padding-right:clamp(24px,9vw,104px)}
+.content{width:min(100%,1300px);max-width:1300px;margin-inline:auto;padding-left:clamp(24px,7vw,104px);padding-right:clamp(24px,7vw,104px)}
+.services{padding-left:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2));padding-right:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2))}
+.feature-photo{padding-left:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2));padding-right:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2))}
+.page-hero{padding-left:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2));padding-right:max(clamp(24px,7vw,104px),calc((100vw - 1050px)/2))}
+@media(max-width:760px){.intro,.content,.services,.feature-photo,.page-hero{padding-left:8vw;padding-right:8vw}.content{width:100%}}
+
